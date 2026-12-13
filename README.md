@@ -2,12 +2,12 @@
 
 Gramáticas y máquina de estados (tintos a $3500).
 
-Integrantes:
-Adrian Stiven Victoria
-Marlon Andres Romero 
-Javier Rubiales Ramos
-Daniel Ramirez Victoris
-
+ ## Integrantes
+- `Adrian Stiven Victoria`
+- `Marlon Andres Romero`
+- `Javier Rubiales Ramos`
+- `Daniel Ramirez Gelviz`
+ 
 ## Cómo ejecutar
 Requiere Python 3.8 o superior, sin librerías externas.
 
